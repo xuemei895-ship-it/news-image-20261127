@@ -1,0 +1,455 @@
+{
+ "datecheck": [
+  "Karachi building collapse kills 3 \u2014 Wed 25 Nov",
+  "India Cabinet clears Rs 11,000-cr scheme \u2014 Wed 25 Nov",
+  "PMLA bench ruling, Supreme Court \u2014 Thu 26 Nov",
+  "Saudi intercepts Houthi missiles \u2014 Thu 26 Nov",
+  "US tariffs on 14 partners proposed \u2014 Wed 26 Nov",
+  "Macy's 100th parade postponed \u2014 announced 25 Nov"
+ ],
+ "heroes": [
+  {
+   "badge": "OFFICIAL",
+   "field": "Politics",
+   "headline": "NZ final count: hung Parliament, 65-65",
+   "pin": [
+    295,
+    128
+   ],
+   "place": "Wellington",
+   "region": "Oceania",
+   "scene": "ballot",
+   "source": "Stuff",
+   "strap": "NZ count deadlocks 65-65",
+   "summary": "Final count out at 2pm Friday: National loses 2 seats; blocs hold 65 each in 130-seat house, one short of 66.",
+   "why": "Opportunity Party holds the balance."
+  },
+  {
+   "badge": "FORECAST",
+   "field": "Economy",
+   "headline": "Black Friday opens: $12.9bn day ahead",
+   "pin": [
+    80,
+    70
+   ],
+   "place": "USA",
+   "region": "N America",
+   "scene": "shop",
+   "source": "Adobe / NRF",
+   "strap": "Black Friday: $12.9bn forecast",
+   "summary": "Stores open 5-6am Friday as Adobe forecasts record $12.9bn US online spend and 126m Americans shop.",
+   "why": "Biggest shopping day tests consumers."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "War",
+   "headline": "Hamas weighs reply after 10 die in Gaza",
+   "pin": [
+    205,
+    82
+   ],
+   "place": "Gaza",
+   "region": "Middle East",
+   "scene": "war",
+   "source": "Dawn",
+   "strap": "Hamas weighs reply after 10 die in Gaza",
+   "summary": "Israel kills 10 people in Gaza, Hamas says, as it weighs a response to the strikes.",
+   "why": "Calm hangs on Hamas's next move."
+  }
+ ],
+ "numbers": [
+  [
+   "65-65",
+   "NZ Parliament deadlock"
+  ],
+  [
+   "$12.9bn",
+   "Black Friday online forecast"
+  ],
+  [
+   "10",
+   "killed in Gaza"
+  ],
+  [
+   "77,000",
+   "UK net migration, lowest since '97"
+  ],
+  [
+   "724,000",
+   "without power in US storm"
+  ],
+  [
+   "7,000t",
+   "diesel on capsized Ibiza tanker"
+  ]
+ ],
+ "oneliners": [
+  {
+   "field": "Politics",
+   "headline": "Trump urges Putin to pull back in Europe",
+   "place": "Washington",
+   "region": "N America",
+   "source": "FMT"
+  },
+  {
+   "field": "Culture",
+   "headline": "Marie-Antoinette bowl fetches record $3.1m",
+   "place": "Paris",
+   "region": "Europe",
+   "source": "Philstar"
+  },
+  {
+   "field": "Crime",
+   "headline": "Train attacker guilty of 14 attempted murders",
+   "place": "Cambridge",
+   "region": "Europe",
+   "source": "Manila Times"
+  },
+  {
+   "field": "Sport",
+   "headline": "Bears stun Lions 39-35 at 0:03",
+   "place": "Detroit",
+   "region": "N America",
+   "source": "Reuters"
+  },
+  {
+   "field": "Tech",
+   "headline": "Musk: every US child gets two SpaceX shares",
+   "place": "USA",
+   "region": "N America",
+   "source": "FMT"
+  },
+  {
+   "field": "Sport",
+   "headline": "India U-19 Women beat England by 36 runs",
+   "place": "Vadodara",
+   "region": "S Asia",
+   "source": "Outlook"
+  },
+  {
+   "field": "Sport",
+   "headline": "Forest v Chelsea tonight 20:00 GMT",
+   "place": "Nottingham",
+   "region": "Europe",
+   "source": "FBref"
+  },
+  {
+   "field": "Sport",
+   "headline": "Werder v Gladbach in Bundesliga tonight",
+   "place": "Bremen",
+   "region": "Europe",
+   "source": "FBref"
+  },
+  {
+   "field": "Sport",
+   "headline": "Venezia v Bologna in Serie A tonight",
+   "place": "Venice",
+   "region": "Europe",
+   "source": "FBref"
+  },
+  {
+   "field": "Sport",
+   "headline": "Brest v Paris FC in Ligue 1 tonight",
+   "place": "Brest",
+   "region": "Europe",
+   "source": "FBref"
+  },
+  {
+   "field": "Sport",
+   "headline": "Levante v Racing in La Liga tonight",
+   "place": "Valencia",
+   "region": "Europe",
+   "source": "FBref"
+  },
+  {
+   "field": "Sport",
+   "headline": "Texas A&M v Texas rivalry game today",
+   "place": "College Station",
+   "region": "N America",
+   "source": "Ticketmaster"
+  },
+  {
+   "field": "Sport",
+   "headline": "Fluminense v Cruzeiro in Serie A today",
+   "place": "Rio",
+   "region": "S America",
+   "source": "FBref"
+  },
+  {
+   "field": "Tech",
+   "headline": "Licensed ride-hailing launch delayed",
+   "place": "Hong Kong",
+   "region": "E Asia",
+   "source": "The Standard"
+  },
+  {
+   "field": "Crime",
+   "headline": "Couple held: passport pages torn out",
+   "place": "Hong Kong",
+   "region": "E Asia",
+   "source": "The Standard"
+  },
+  {
+   "field": "Politics",
+   "headline": "Opposition questions special prosecutor",
+   "place": "Accra",
+   "region": "Africa",
+   "source": "AfricaFrontPage"
+  },
+  {
+   "field": "Tech",
+   "headline": "57m fake emergency calls in 2025, NCC says",
+   "place": "Abuja",
+   "region": "Africa",
+   "source": "AfricaFrontPage"
+  },
+  {
+   "field": "Politics",
+   "headline": "EU leaders wrestle over budget, Ukraine funds",
+   "place": "Brussels",
+   "region": "Europe",
+   "source": "The Standard"
+  },
+  {
+   "field": "Politics",
+   "headline": "Lithuania threatens Taiwan office status",
+   "place": "Vilnius",
+   "region": "Europe",
+   "source": "The Standard"
+  },
+  {
+   "field": "Economy",
+   "headline": "BoE to cut capital rules for UK lenders",
+   "place": "London",
+   "region": "Europe",
+   "source": "The Standard"
+  },
+  {
+   "field": "Politics",
+   "headline": "Minister dismisses Hasina return talk",
+   "place": "Dhaka",
+   "region": "S Asia",
+   "source": "NDTV"
+  },
+  {
+   "field": "Culture",
+   "headline": "Princess Diana charity into administration",
+   "place": "London",
+   "region": "Europe",
+   "source": "Straits Times"
+  },
+  {
+   "field": "Sport",
+   "headline": "Jordie Barrett to captain All Blacks",
+   "place": "Wellington",
+   "region": "Oceania",
+   "source": "RTHK"
+  }
+ ],
+ "small": [
+  {
+   "badge": "REPORTED",
+   "field": "Economy",
+   "headline": "Amazon workers strike in 20 countries",
+   "pin": [
+    182,
+    58
+   ],
+   "place": "Berlin",
+   "region": "Global",
+   "scene": "city",
+   "source": "UNI Global Union",
+   "summary": "Make Amazon Pay walkouts hit warehouses this weekend."
+  },
+  {
+   "badge": "CONFIRMED",
+   "field": "Sport",
+   "headline": "India v NZ 2nd Test starts today",
+   "pin": [
+    300,
+    140
+   ],
+   "place": "Christchurch",
+   "region": "Oceania",
+   "scene": "sport",
+   "source": "Reuters",
+   "summary": "NZ 77/1 at lunch on Day 1; Brar takes wicket on debut."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "Environment",
+   "headline": "Storm cuts power to 724,000 homes",
+   "pin": [
+    70,
+    62
+   ],
+   "place": "USA",
+   "region": "N America",
+   "scene": "storm",
+   "source": "NDTV",
+   "summary": "Thanksgiving storm cancels 400 flights, delays 2,000."
+  },
+  {
+   "badge": "OFFICIAL",
+   "field": "Politics",
+   "headline": "UK net migration lowest since 1997",
+   "pin": [
+    172,
+    55
+   ],
+   "place": "London",
+   "region": "Europe",
+   "scene": "chart",
+   "source": "ONS",
+   "summary": "Net migration falls to 77,000, ONS says, excl. pandemic."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "Environment",
+   "headline": "Tanker capsizes off Ibiza, one dead",
+   "pin": [
+    175,
+    78
+   ],
+   "place": "Ibiza",
+   "region": "Europe",
+   "scene": "ship",
+   "source": "Dawn",
+   "summary": "Diesel tanker carrying up to 7,000 tonnes capsizes."
+  },
+  {
+   "badge": "CLAIM",
+   "field": "War",
+   "headline": "Drone strike kills two Italians in Kuwait",
+   "pin": [
+    218,
+    85
+   ],
+   "place": "Kuwait",
+   "region": "Middle East",
+   "scene": "night",
+   "source": "Dawn",
+   "summary": "Kuwait says an Iranian drone hit a defence site; Iran denies."
+  },
+  {
+   "badge": "CLAIM",
+   "field": "Economy",
+   "headline": "Trump seeks probe into 'fake' GDP",
+   "pin": [
+    95,
+    75
+   ],
+   "place": "Washington",
+   "region": "N America",
+   "scene": "chart",
+   "source": "Dawn",
+   "summary": "Trump demands inquiry after growth revised up to 4.3%."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "War",
+   "headline": "Zelensky warns of new mass strike",
+   "pin": [
+    198,
+    52
+   ],
+   "place": "Kyiv",
+   "region": "Europe",
+   "scene": "night",
+   "source": "Times Now",
+   "summary": "Intelligence of fresh strike being prepared, he says."
+  },
+  {
+   "badge": "CONFIRMED",
+   "field": "Sport",
+   "headline": "Gukesh-Sindarov level; rest day today",
+   "pin": [
+    178,
+    62
+   ],
+   "place": "Geneva",
+   "region": "Europe",
+   "scene": "chess",
+   "source": "Chess.com",
+   "summary": "Game 3 drawn, match 1.5-1.5; Game 4 on Saturday."
+  },
+  {
+   "badge": "FORECAST",
+   "field": "Sport",
+   "headline": "Rising Stars semi-final 2 today",
+   "pin": [
+    222,
+    92
+   ],
+   "place": "Doha",
+   "region": "Middle East",
+   "scene": "sport",
+   "source": "CricketWorld",
+   "summary": "Pakistan Shaheens v Bangladesh A, first ball 10:00 UTC."
+  },
+  {
+   "badge": "CONFIRMED",
+   "field": "Crime",
+   "headline": "Depardieu to stand trial for rape",
+   "pin": [
+    175,
+    60
+   ],
+   "place": "Paris",
+   "region": "Europe",
+   "scene": "scales",
+   "source": "Korea Times",
+   "summary": "French court orders trial over alleged 2018 rape."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "Crime",
+   "headline": "Police rescue 164 in cyber-slavery bust",
+   "pin": [
+    255,
+    88
+   ],
+   "place": "New Delhi",
+   "region": "S Asia",
+   "scene": "city",
+   "source": "NDTV",
+   "summary": "92 Indonesians, 72 Malaysians freed in Delhi raid."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "War",
+   "headline": "Kim calls to expand nuclear programme",
+   "pin": [
+    285,
+    70
+   ],
+   "place": "Pyongyang",
+   "region": "E Asia",
+   "scene": "night",
+   "source": "KCNA",
+   "summary": "Wider tactical deployment urged on factory tour, KCNA says."
+  },
+  {
+   "badge": "REPORTED",
+   "field": "Economy",
+   "headline": "Europe picks next ECB president",
+   "pin": [
+    185,
+    58
+   ],
+   "place": "Frankfurt",
+   "region": "Europe",
+   "scene": "city",
+   "source": "WSJ",
+   "summary": "Spain's Hernandez de Cos to succeed Lagarde in Feb."
+  }
+ ],
+ "timeline": [
+  "00:20 NZ 77/1 at lunch, Test Day 1",
+  "02:00 NZ final count lands",
+  "10:00 Rising Stars SF2, Doha",
+  "10:00 US stores open Black Friday",
+  "19:30 Werder v Gladbach",
+  "20:00 Forest v Chelsea"
+ ]
+}
